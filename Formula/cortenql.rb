@@ -1,28 +1,28 @@
 class Cortenql < Formula
   desc "Create CortenQL services and add modules to them"
   homepage "https://cortenql.dev"
-  version "0.2.0"
+  version "0.3.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/corten-ql/cortenql/releases/download/v0.2.0/cortenql-aarch64-apple-darwin.tar.gz"
-      sha256 "738855f6b95b151b9149735647f861a3f0219dcec2e90edd65687f259f6968db"
+      url "https://github.com/corten-ql/cortenql/releases/download/v0.3.0/cortenql-aarch64-apple-darwin.tar.gz"
+      sha256 "052dc9b64270901819e105e351ff28a3b95c582ffdc8f043666e23bebce7e273"
     end
     on_intel do
-      url "https://github.com/corten-ql/cortenql/releases/download/v0.2.0/cortenql-x86_64-apple-darwin.tar.gz"
-      sha256 "63c57ff4751b7896f603dd322a225eb013aaf35f4000369f33dff4b54877d855"
+      url "https://github.com/corten-ql/cortenql/releases/download/v0.3.0/cortenql-x86_64-apple-darwin.tar.gz"
+      sha256 "712d77ad87c061c4d80ef04e74326e47e6bdee5fda9812e3ed088f311fc701fc"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/corten-ql/cortenql/releases/download/v0.2.0/cortenql-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "5515a5b09e83db33aae3465e6c45f324a49d7abd0275a5e721e9c3a288092184"
+      url "https://github.com/corten-ql/cortenql/releases/download/v0.3.0/cortenql-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "e5992e6b8f8772c28312896af79f43602699e658ce1068257c380a9ec7715d3b"
     end
     on_intel do
-      url "https://github.com/corten-ql/cortenql/releases/download/v0.2.0/cortenql-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "853ad7631f349562f57c0a1df5bd6d26ad4a2cd17327038777f891248e3d6e03"
+      url "https://github.com/corten-ql/cortenql/releases/download/v0.3.0/cortenql-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "0bcd2dcd9ecc2e933aace1e46d117a4b7577ed247e81a6b77a42276d0042f0a7"
     end
   end
 
